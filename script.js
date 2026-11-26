@@ -1,6 +1,7 @@
 // ============ helpers ============
-function rand(n){return Math.floor(Math.random()*n)}   // random whole number from 0 to n-1
-var dark=document.body.id=='basement';                 // true only on the dark page
+//function rand(n){return Math.floor(Math.random()*n)}   // random whole number from 0 to n-1
+//var dark=document.body.id=='basement';                 // true only on the dark page
+
 
 // ============ 1. enter gate (home page only) ============
 function enter(sound){
@@ -8,9 +9,11 @@ function enter(sound){
   if(sound){document.getElementById('snd').play()}     // plays song.mp3 if you put one in the folder
 }
 
-// ============ 2. fake visitor counter (a real one needs a server!) ============
+
+// ============ 2. fake visitor counter  ============
 var c=document.getElementById('count');
 if(c){c.textContent=10000+rand(90000)}
+
 
 // ============ 3. mouse trail ============
 document.onmousemove=function(e){
@@ -37,8 +40,9 @@ function popup(){
 }
 function closePopup(btn){
   btn.closest('.popup').remove();
-  if(rand(10)<4){popup()}                              // sometimes closing one opens another!
+  if(rand(10)<4){popup()}                              // sometimes closing one opens another
 }
+
 function loop(){
   var max=innerWidth<700?2:5;                          // fewer popups on phones
   if(document.querySelectorAll('.popup').length<max){popup()}
@@ -64,3 +68,7 @@ function art(box,n){
 }
 if(document.getElementById('art')){art(document.getElementById('art'),45)}
 if(document.getElementById('artbg')){art(document.getElementById('artbg'),35)}
+//FOR LATER
+
+
+//GOOD AMOUNT OF JAVASCRIPT WAS WITH HELP OF SEARCHING UP THINGS ON GOOGLE AND HAVING GOOGLE GEMINI ANSWER.
