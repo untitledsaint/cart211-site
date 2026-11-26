@@ -6,7 +6,7 @@ var dark=document.body.id=='basement';                 // true only on the dark 
 // ============ 1. enter gate (home page only) ============
 function enter(sound){
   document.getElementById('gate').remove();
-  if(sound){document.getElementById('snd').play()}     // plays song.mp3 if you put one in the folder
+  if(sound){document.getElementById('snd').play()}     
 }
 
 
@@ -71,4 +71,4 @@ if(document.getElementById('artbg')){art(document.getElementById('artbg'),35)}
 //FOR LATER
 
 
-//GOOD AMOUNT OF JAVASCRIPT WAS WITH HELP OF SEARCHING UP THINGS ON GOOGLE AND HAVING GOOGLE GEMINI ANSWER.
+//MOST OF THE JAVASCRIPT WAS WITH HELP OF SEARCHING UP THINGS ON GOOGLE AND HAVING GOOGLE GEMINI ANSWER.
