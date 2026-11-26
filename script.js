@@ -1,6 +1,6 @@
 // ============ helpers ============
-//function rand(n){return Math.floor(Math.random()*n)}   // random whole number from 0 to n-1
-//var dark=document.body.id=='basement';                 // true only on the dark page
+function rand(n){return Math.floor(Math.random()*n)}   // random whole number from 0 to n-1
+var dark=document.body.id=='basement';                 // true only on the dark page
 
 
 // ============ 1. enter gate (home page only) ============
