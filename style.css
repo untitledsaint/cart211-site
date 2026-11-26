@@ -1,0 +1,83 @@
+/* ==========================================================
+   1. PAGE BACKGROUNDS - ONE LINE PER PAGE (change these!)
+   To use a gif on a page, replace everything after "background:" with url(yourgif.gif)
+   Example:  body#about{background:url(mygif.gif)}
+   Put the gif in the same folder as the .html files.
+   ========================================================== */
+body{background:#fd0de4}
+body#index{background:#fd0de4 repeating-linear-gradient(45deg,#0ff 0 20px,#ff0 20px 40px,#fd0de4 40px 60px)}
+body#about{background:#0ff radial-gradient(#fd0de4 30%,transparent 31%) 0 0/28px 28px}
+body#blog{background:conic-gradient(#fd0de4 25%,#0ff 0 50%,#ff0 0 75%,#0f0 0) 0 0/60px 60px}
+body#gallery{background:repeating-linear-gradient(0deg,#fd0de4 0 2px,transparent 2px 14px),repeating-linear-gradient(90deg,#0ff 0 2px,transparent 2px 14px),#000}
+body#music{background:repeating-radial-gradient(circle at 50% 50%,#ff0 0 10px,#f60 10px 20px,#fd0de4 20px 30px)}
+body#links{background:#0f0 repeating-linear-gradient(90deg,#ff0 0 15px,#0f0 15px 30px,#0ff 30px 45px)}
+body#guestbook{background:conic-gradient(from 45deg,#ff0,#fd0de4,#0ff,#ff0) fixed}
+body#quiz{background:#fd0de4 repeating-linear-gradient(-45deg,#fff 0 10px,#fd0de4 10px 20px)}
+body#sitemap{background:#ff0 radial-gradient(#00f 20%,transparent 21%) 0 0/40px 40px}
+body#basement{background:url(bg.gif),repeating-radial-gradient(circle at 30% 30%,#200 0 20px,#310 20px 40px,#020 40px 60px)}
+
+/* ===== 2. EVERYTHING ELSE ===== */
+body{margin:0;font:15px "Comic Sans MS","Comic Sans",cursive;color:#008;cursor:crosshair;overflow-x:hidden}
+body:after{content:"\1F440";position:fixed;left:6px;bottom:4px;font-size:28px;pointer-events:none;z-index:60}
+a{color:#00f}a:visited{color:#f00}a:hover{background:#ff0;color:#f0f}
+h2,h3{font-family:Impact,fantasy;text-align:center;color:#fd0de4;text-shadow:0 0 8px #fff,2px 2px #0ff}
+hr{height:6px;border:0;background:linear-gradient(90deg,red,orange,yellow,lime,cyan,blue,violet)}
+img,table,textarea,input{max-width:100%}
+textarea,input{box-sizing:border-box}
+.top{display:block;background:#000;color:#0f0;font:bold 14px monospace;padding:3px}
+.rainbow{font:bold 44px Impact,fantasy;text-align:center;margin:6px;background:linear-gradient(90deg,red,orange,yellow,lime,cyan,blue,magenta,red);background-size:200%;-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 6px #fff);animation:slide 3s linear infinite}
+@keyframes slide{to{background-position:200%}}
+.blink{animation:blink 1s steps(2,start) infinite}
+@keyframes blink{to{visibility:hidden}}
+.construction{background:repeating-linear-gradient(45deg,#ff0 0 15px,#000 15px 30px);text-align:center;padding:8px;font:bold 18px Impact,fantasy;color:#fff}
+.construction span{background:red;padding:2px 12px;border:3px outset #fff}
+.layout{width:980px;max-width:100%;margin:10px auto;border-spacing:8px}
+.layout td{vertical-align:top;border:4px ridge #fd0de4;background:#ffffd0;padding:8px}
+td.side{width:160px;background:#0f0}
+td.right{background:#0ff}
+.nav a{display:block;margin:4px 0;padding:4px;background:#fd0de4;color:#ff0;font-weight:bold;text-decoration:none;border:2px outset #fff}
+.nav a:nth-child(even){transform:rotate(1.5deg)}
+.nav a:hover{background:#00f;color:#0f0}
+.stickers{text-align:center}
+.stickers span{display:inline-block;margin:3px;padding:4px 10px;background:#ff0;color:#f00;border:3px dashed #fd0de4;font:bold 12px Arial,sans-serif;transform:rotate(-4deg)}
+.stickers span:nth-child(2n){transform:rotate(5deg);background:#0f0;color:#00f}
+.stickers span:nth-child(3n){background:#fd0de4;color:#fff}
+.ad{margin:10px 0;padding:8px;text-align:center;font:bold 14px Arial,sans-serif;border:3px dashed #000}
+.ad:hover{transform:rotate(4deg)}
+.a1{background:red;color:#ff0}.a2{background:#ff0;color:#f0f}.a3{background:#000;color:#0f0;border-style:outset}
+.a4{background:#fff;color:#00f;border:4px double #f00}.a5{background:orange;color:#00f}.a6{background:#808;color:#fff}
+.banner{width:468px;max-width:100%;height:60px;margin:6px auto;border:3px outset #888;background:linear-gradient(90deg,red,yellow,lime,cyan,blue);font:bold 22px/60px Impact,fantasy;text-align:center;color:#fff;text-shadow:2px 2px #000}
+.counter{background:#000;color:#0f0;font:bold 22px "Courier New",monospace;letter-spacing:5px;border:3px inset #888;padding:4px;text-align:center;width:150px;max-width:90%;margin:6px auto}
+.btn{display:inline-block;width:88px;height:31px;line-height:31px;font:bold 11px Arial,sans-serif;text-align:center;border:2px outset #ccc;margin:3px;color:#fff}
+.pic{display:inline-block;width:140px;margin:6px;border:5px ridge gold;background:#fff;text-align:center;font-size:12px}
+.pic div{height:110px;font-size:50px;line-height:110px}
+.box{border:4px groove #fd0de4;background:#fff;padding:6px;margin:8px 0}
+.foot{text-align:center;background:#000;color:#fff;padding:8px;font-size:12px}
+.sp{position:fixed;pointer-events:none;animation:fade 1s forwards}
+@keyframes fade{to{opacity:0;transform:translateY(25px) rotate(90deg)}}
+#gate{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;background:repeating-linear-gradient(45deg,#fd0de4 0 20px,#000 20px 40px)}
+.gatebox{background:#000;color:#fd0de4;border:5px outset #fff;padding:24px;margin:10px;text-align:center;font:bold 24px Impact,fantasy}
+.gatebox button{font:bold 16px Arial,sans-serif;margin:8px;padding:6px 12px}
+.popup{position:fixed;z-index:99;width:220px;background:#c0c0c0;border:3px outset #fff;font:13px Arial,sans-serif;color:#000;text-align:center;box-shadow:4px 4px #000;animation:pop .3s}
+@keyframes pop{from{transform:scale(0)}}
+.popup .bar{background:linear-gradient(90deg,#008,#08f);color:#fff;padding:3px;display:flex;justify-content:space-between}
+.popup p{margin:10px}
+.float{position:fixed;right:8px;bottom:8px;z-index:50;width:130px;animation:wig .5s infinite alternate}
+@keyframes wig{to{transform:rotate(6deg) scale(1.08)}}
+.abs1{background:conic-gradient(red,yellow,lime,cyan,blue,magenta,red)}
+.abs2{background:repeating-radial-gradient(circle,#f0f 0 10px,#0ff 10px 20px,#ff0 20px 30px)}
+.abs3{background:repeating-linear-gradient(120deg,#000 0 12px,#f60 12px 24px,#0f9 24px 36px)}
+.abs{padding:6px;margin:12px 0;border:5px dotted #000}.abs p{background:rgba(255,255,255,.85);margin:8px;padding:6px}
+.art{position:relative;height:320px;overflow:hidden;background:#000;border:4px ridge #fd0de4;margin:8px 0}
+.shape{position:absolute}
+#artbg{position:fixed;inset:0;z-index:-1;overflow:hidden}
+/* ===== 3. TABLETS AND PHONES ===== */
+@media(max-width:900px){
+ .layout,.layout tbody,.layout tr,.layout td{display:block;width:auto!important}
+ .layout{margin:6px}
+ .layout td{margin:8px 0}
+ .nav a{display:inline-block;margin:2px}
+ .side .ad{display:inline-block;width:46%;vertical-align:top;box-sizing:border-box}
+ .rainbow{font-size:34px}
+}
+@media(max-width:500px){.rainbow{font-size:26px}.float{width:100px}.popup{width:190px}}
