@@ -1,22 +1,153 @@
 /* ===== THE BASEMENT (dark page) =====
    The gif/background for this page is the "body#basement" line in style.css (line 17). */
-body.dark{color:#c8b6a6;font:16px "Courier New",monospace}
+body.dark {
+  color: #c8b6a6;
+  font:
+    16px "Courier New",
+    monospace;
+}
 /* clown cursor (an emoji drawn as a tiny svg). To use your own image: cursor:url(clown.png) 0 0,auto */
-body.dark,body.dark *{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Ctext y='26' font-size='26'%3E%F0%9F%A4%A1%3C/text%3E%3C/svg%3E") 16 16,auto}
-.dark a{color:#9acd32}.dark a:visited{color:#a0a}.dark a:hover{color:#f00;letter-spacing:3px;background:none}
-.dark h2{font:bold 26px Impact,fantasy;color:#9acd32;text-shadow:2px 2px #300}
-.dmq{display:block;background:#600;color:#000;font:bold 15px Impact,fantasy;padding:4px}
-.wrap{width:760px;max-width:94%;margin:auto}
-.drip{font:bold 64px Impact,fantasy;color:#b00;text-align:center;margin:14px 0;transform:skew(-8deg) rotate(-2deg);text-shadow:0 5px 0 #400,0 12px 8px #800,0 22px 12px #300;animation:shake .4s infinite}
-@keyframes shake{25%{transform:skew(-8deg) rotate(-1deg) translate(2px,-2px)}75%{transform:skew(-8deg) rotate(-3deg) translate(-2px,2px)}}
-.whisper{text-align:center;color:#6b8e23;font-style:italic;transform:rotate(1deg)}
-.eyes{text-align:center;font-size:48px;letter-spacing:20px;animation:wob 2s ease-in-out infinite}
-@keyframes wob{50%{transform:scale(1.2) rotate(5deg)}}
-.slime{background:#243b0f;border:7px dotted #9acd32;border-radius:40% 60% 30% 70%/60% 30% 70% 40%;padding:28px 40px;margin:26px 0;transform:rotate(-1.5deg);box-shadow:0 0 25px #6b8e23}
-.flesh{background:#d9a0a0;color:#300;border:8px outset #a33;padding:14px;margin:26px 0;transform:rotate(2deg) skew(-2deg)}
-.clown{font-size:90px;text-align:center;animation:spin 6s linear infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
-.dark .ad{border:3px solid #800;transform:rotate(-2deg)}
-.d1{background:#400;color:#f66}.d2{background:#102;color:#0f0}.d3{background:#cc0;color:#000}
-.dark .popup{background:#200;color:#c8b6a6;border-color:#800}.dark .popup .bar{background:#800}
-@media(max-width:600px){.drip{font-size:38px}.eyes{font-size:32px;letter-spacing:8px}.slime{padding:18px 22px}.clown{font-size:60px}}
+body.dark,
+body.dark * {
+  cursor:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Ctext y='26' font-size='26'%3E%F0%9F%A4%A1%3C/text%3E%3C/svg%3E")
+      16 16,
+    auto;
+}
+.dark a {
+  color: #9acd32;
+}
+.dark a:visited {
+  color: #a0a;
+}
+.dark a:hover {
+  color: #f00;
+  letter-spacing: 3px;
+  background: none;
+}
+.dark h2 {
+  font:
+    bold 26px Impact,
+    fantasy;
+  color: #9acd32;
+  text-shadow: 2px 2px #300;
+}
+.dmq {
+  display: block;
+  background: #600;
+  color: #000;
+  font:
+    bold 15px Impact,
+    fantasy;
+  padding: 4px;
+}
+.wrap {
+  width: 760px;
+  max-width: 94%;
+  margin: auto;
+}
+.drip {
+  font:
+    bold 64px Impact,
+    fantasy;
+  color: #b00;
+  text-align: center;
+  margin: 14px 0;
+  transform: skew(-8deg) rotate(-2deg);
+  text-shadow:
+    0 5px 0 #400,
+    0 12px 8px #800,
+    0 22px 12px #300;
+  animation: shake 0.4s infinite;
+}
+@keyframes shake {
+  25% {
+    transform: skew(-8deg) rotate(-1deg) translate(2px, -2px);
+  }
+  75% {
+    transform: skew(-8deg) rotate(-3deg) translate(-2px, 2px);
+  }
+}
+.whisper {
+  text-align: center;
+  color: #6b8e23;
+  font-style: italic;
+  transform: rotate(1deg);
+}
+.eyes {
+  text-align: center;
+  font-size: 48px;
+  letter-spacing: 20px;
+  animation: wob 2s ease-in-out infinite;
+}
+@keyframes wob {
+  50% {
+    transform: scale(1.2) rotate(5deg);
+  }
+}
+.slime {
+  background: #243b0f;
+  border: 7px dotted #9acd32;
+  border-radius: 40% 60% 30% 70%/60% 30% 70% 40%;
+  padding: 28px 40px;
+  margin: 26px 0;
+  transform: rotate(-1.5deg);
+  box-shadow: 0 0 25px #6b8e23;
+}
+.flesh {
+  background: #d9a0a0;
+  color: #300;
+  border: 8px outset #a33;
+  padding: 14px;
+  margin: 26px 0;
+  transform: rotate(2deg) skew(-2deg);
+}
+.clown {
+  font-size: 90px;
+  text-align: center;
+  animation: spin 6s linear infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.dark .ad {
+  border: 3px solid #800;
+  transform: rotate(-2deg);
+}
+.d1 {
+  background: #400;
+  color: #f66;
+}
+.d2 {
+  background: #102;
+  color: #0f0;
+}
+.d3 {
+  background: #cc0;
+  color: #000;
+}
+.dark .popup {
+  background: #200;
+  color: #c8b6a6;
+  border-color: #800;
+}
+.dark .popup .bar {
+  background: #800;
+}
+@media (max-width: 600px) {
+  .drip {
+    font-size: 38px;
+  }
+  .eyes {
+    font-size: 32px;
+    letter-spacing: 8px;
+  }
+  .slime {
+    padding: 18px 22px;
+  }
+  .clown {
+    font-size: 60px;
+  }
+}

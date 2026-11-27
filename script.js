@@ -27,13 +27,13 @@ document.onmousemove=function(e){
 };
 
 // ============ 4. random popups  ============
-var msgs=['You WON a FREE MEOWL!!!','Your computer has 3 VIRUSES!! Click OK to fix','Hot singles in your walls!!','Download more WIFI?','DONT PRESS OK','This site is under surveillance by a cat somewhere in Albania','SECRET PAGE FOUND<br><a href="basement.html">enter hell</a>','You are a specil costume are'];
+var msgs=['You WON a FREE MEOWL!!!','☠ ☠ ☠','Your computer has 3 VIRUSES!! Click OK to fix','Hot singles in your walls!!','Download more WIFI?','DONT PRESS OK','This site is under surveillance by a cat somewhere in Albania','SECRET PAGE FOUND<br><a href="basement.html">enter hell</a>','You are a specil costume are'];
 var dmsgs=['it knows your name','THE BIGCHICKEN is watching','your location has been pinged','the flesh walls are hungry','please do not look behind you, it hates eye contact','you can still leave<br><a href="index.html">Exit</a>'];
 function popup(){
   var list=dark?dmsgs:msgs;
   var d=document.createElement('div');
   d.className='popup';
-  d.innerHTML='<div class="bar"><b>Alert!!!</b><button onclick="closePopup(this)">X</button></div><p>'+list[rand(list.length)]+'</p><button onclick="closePopup(this)">OK</button>';
+  d.innerHTML='<div class="bar"><b>ALERT!</b><button onclick="closePopup(this)">X</button></div><p>'+list[rand(list.length)]+'</p><button onclick="closePopup(this)">OK</button>';
   d.style.left=rand(Math.max(1,innerWidth-240))+'px';
   d.style.top=rand(Math.max(1,innerHeight-150))+'px';
   document.body.appendChild(d);
