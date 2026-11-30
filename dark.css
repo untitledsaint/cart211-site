@@ -1,12 +1,11 @@
-/* ===== THE BASEMENT (dark page) =====
-   The gif/background for this page is the "body#basement" line in style.css (line 17). */
+
 body.dark {
   color: #c8b6a6;
   font:
     16px "Courier New",
     monospace;
 }
-/* clown cursor (an emoji drawn as a tiny svg). To use your own image: cursor:url(clown.png) 0 0,auto */
+
 body.dark,
 body.dark * {
   cursor:
@@ -151,3 +150,5 @@ body.dark * {
     font-size: 60px;
   }
 }
+
+/*GOOD AMOUNT OF THE CODE WAS WITH HELP OF SEARCHING UP THINGS ON GOOGLE AND HAVING GOOGLE GEMINI ANSWER AS WELL AS BRAD TODDS DEMONSTRATIONS AND STUDIOS IN CLASS.*/

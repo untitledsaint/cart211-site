@@ -1,9 +1,4 @@
-/* ==========================================================
-   1. PAGE BACKGROUNDS - ONE LINE PER PAGE (change these!)
-   To use a gif on a page, replace everything after "background:" with url(yourgif.gif)
-   Example:  body#about{background:url(mygif.gif)}
-   Put the gif in the same folder as the .html files.
-   ========================================================== */
+backgrounds for each page
 body {
   background: #fd0de4;
 }
@@ -66,7 +61,7 @@ body#basement {
     );
 }
 
-/* ===== 2. EVERYTHING ELSE ===== */
+/* all designs of boxes, tabs etc*/
 body {
   margin: 0;
   font:
@@ -479,7 +474,7 @@ td.right {
   z-index: -1;
   overflow: hidden;
 }
-/* ===== 3. TABLETS AND PHONES ===== */
+/*mobile devices*/
 @media (max-width: 900px) {
   .layout,
   .layout tbody,
@@ -519,3 +514,5 @@ td.right {
     width: 190px;
   }
 }
+
+/*GOOD AMOUNT OF THE CODE WAS WITH HELP OF SEARCHING UP THINGS ON GOOGLE AND HAVING GOOGLE GEMINI ANSWER AS WELL AS BRAD TODDS DEMONSTRATIONS AND STUDIOS IN CLASS.*/

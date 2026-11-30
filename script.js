@@ -3,19 +3,19 @@ function rand(n){return Math.floor(Math.random()*n)}   // random whole number fr
 var dark=document.body.id=='basement';                 // true only on the dark page
 
 
-// ============ 1. enter gate (home page only) ============
+// ============  homepage gate for sound or no osund ============
 function enter(sound){
   document.getElementById('gate').remove();
   if(sound){document.getElementById('snd').play()}     
 }
 
 
-// ============ 2. fake visitor counter  ============
+// ============  fake visitor counter  ============
 var c=document.getElementById('count');
 if(c){c.textContent=10000+rand(90000)}
 
 
-// ============ 3. mouse trail ============
+// ============  mouse trail ============
 document.onmousemove=function(e){
   var s=document.createElement('span');
   s.className='sp';
@@ -26,9 +26,9 @@ document.onmousemove=function(e){
   setTimeout(function(){s.remove()},1000);
 };
 
-// ============ 4. random popups  ============
-var msgs=['You WON a FREE MEOWL!!!','☠ ☠ ☠','Your computer has 3 VIRUSES!! Click OK to fix','Hot singles in your walls!!','Download more WIFI?','DONT PRESS OK','This site is under surveillance by a cat somewhere in Albania','SECRET PAGE FOUND<br><a href="basement.html">enter hell</a>','You are a specil costume are'];
-var dmsgs=['it knows your name','THE BIGCHICKEN is watching','your location has been pinged','the flesh walls are hungry','please do not look behind you, it hates eye contact','you can still leave<br><a href="index.html">Exit</a>'];
+// ============  random popups  ============
+var msgs=['You WON a FREE MEOWL!!!','☠ ☠ ☠','Your computer has 3 VIRUSES!! Click OK to fix','Hot singles in your walls!!','Download more WIFI?','DONT PRESS OK','This site is under surveillance by a cat somewhere in Albania','GALLERY<img src="redtriangle.PNG" width="50" >','You are a specil costume are','find me in the gallery','This site is under surveillance by a cat somewhere in Mexico','This site is under surveillance by a cat somewhere in Poland','Press OK for more green in your life','You agree to the TOS by pressing OK'];
+var dmsgs=['it knows your name','triangle','THE BIGCHICKEN is watching','your location has been pinged','the flesh walls are hungry','please do not look behind you, it hates eye contact','you can still leave<br><a href="index.html">Exit</a>'];
 function popup(){
   var list=dark?dmsgs:msgs;
   var d=document.createElement('div');
@@ -50,7 +50,7 @@ function loop(){
 }
 setTimeout(loop,2000);
 
-// ============ 5. journal page: random abstract shapes ============
+// ========== random abstract shapes for journal ============
 function art(box,n){
   box.innerHTML='';
   for(var i=0;i<n;i++){
@@ -68,7 +68,7 @@ function art(box,n){
 }
 if(document.getElementById('art')){art(document.getElementById('art'),45)}
 if(document.getElementById('artbg')){art(document.getElementById('artbg'),35)}
-//FOR LATER
+
 
 
 //MOST OF THE JAVASCRIPT WAS WITH HELP OF SEARCHING UP THINGS ON GOOGLE AND HAVING GOOGLE GEMINI ANSWER.
